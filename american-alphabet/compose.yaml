@@ -1,0 +1,14 @@
+services:
+  alphabet:
+    build: .
+    ports:
+      - "127.0.0.1:8080:3000"
+    volumes:
+      - ./data:/app/data:ro
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    init: true
+    restart: unless-stopped

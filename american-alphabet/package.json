@@ -1,0 +1,15 @@
+{
+  "name": "american-alphabet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive American English alphabet with three words per letter.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "UNLICENSED"
+}

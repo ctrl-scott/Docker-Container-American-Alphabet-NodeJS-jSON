@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>American English Alphabet</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>American English Alphabet</h1>
+      <p>Select a letter to see three words.</p>
+    </header>
+    <nav id="alphabet" class="alphabet" aria-label="Choose a letter"></nav>
+    <section class="display" aria-label="Selected letter and words" aria-live="polite" aria-atomic="true">
+      <div class="letter-card" id="letter">A</div>
+      <ul class="words" id="words" aria-label="Example words"></ul>
+      <p class="status" id="status" role="status"></p>
+    </section>
+    <noscript><p>Enable JavaScript to select other letters.</p></noscript>
+  </main>
+</body>
+</html>
